@@ -1,0 +1,5 @@
+channel,revenue,orders,avg_order_value,share_pct
+Online,617149.81,1226,503.38,46.2
+In-Store,490784.89,909,539.92,36.8
+Wholesale,210769.71,368,572.74,15.8
+Unknown,16547.78,30,551.59,1.2
